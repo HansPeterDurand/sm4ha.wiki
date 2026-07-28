@@ -18,14 +18,14 @@ Folgende Komponenten und Software Versionen werden eingesetzt
 ### Home Assistant
 * 2026.07 Bestehend aus:
   * Core 2026.7.4
-Supervisor 2026.07.3
-		○ Operating System 18.1
-		○ Frontend 20260624.6
+  * Supervisor 2026.07.3
+  * Operating System 18.1
+  * Frontend 20260624.6
 * Folgende Integration ist aus meiner Sicht notwendig
-		○ Tasmota - Mit dieser Integration können Tasmota-Geräte über MQTT überwacht werden.
+  *Tasmota - Mit dieser Integration können Tasmota-Geräte über MQTT überwacht werden.
 * Folgende Apps werden benötigt:
-		○ Mosquito MQTT Broker 7.1.0
-		○ MQTT Explorer 1.0.3 (Hilfreich für Fehlersuche). Es gibt seit einiger Zeit auch ein MQTT-Client der unter Windows oder Linux betrieben werden kann ([Link](https://mqtt-explorer.com/)). Ebenfalls sehr empfehlenswert.
+  * Mosquito MQTT Broker 7.1.0
+  * MQTT Explorer 1.0.3 (Hilfreich für Fehlersuche). Es gibt seit einiger Zeit auch ein MQTT-Client der unter Windows oder Linux betrieben werden kann ([Link](https://mqtt-explorer.com/)). Ebenfalls sehr empfehlenswert.
 
 ### gPlugM IoT-Adapter
-	• Modell: gPlugM (Tasmota Version: 14.5.0 [tasmota32])
+* Modell: gPlugM (Tasmota Version: 15.3.0 [tasmota32])
