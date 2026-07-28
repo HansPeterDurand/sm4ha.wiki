@@ -4,3 +4,28 @@ Seit nahezu zwei Jahren betreibe ich zwei Instanzen (eine Test- und Produktions-
 Per Zufall bin ich auf [Produkte der Firma Gantrisch Energie AG](https://gplug.ch/) gestossen, welche unter anderem auch in Home Assistant integriert werden können. Es besteht bereits eine Beschreibung für das Produkt gPlugD ([Integration gPlug in Home Assistant](https://gplug.ch/blog/integration-gplug-in-home-assistent/)).  
 
 Diese Dokumentation beschreibt die Integration auf der Test Plattform von Home Assistant. Sie ist eine Ergänzung zu den bestehenden Dokumentationen der Firma Gantrisch Energie AG und soll weiteren zukünftigen Benutzern die Integration erleichtern. Die Dokumentation widerspiegelt meinen Stand des Wissens vom Juli 2026.
+
+<img width="1832" height="754" alt="grafik" src="https://github.com/user-attachments/assets/c32c3e46-549d-4f90-b580-7d091ff2df52" />
+
+# Ist Zustand
+Als IoT-Adapter für den Landis + Gyr (L+G) Smart Meter E450 eignet sich das [Produkt gPlugM](https://gplug.ch/produkte/gplugm/).
+Folgende Komponenten und Software Versionen werden eingesetzt
+
+Software
+Smart Meter:
+	• Landis & Gyr E450
+
+Home Assistant
+	• 2025.10 Bestehend aus:
+		○ Core 2026.7.4
+		○ Supervisor 2026.07.3
+		○ Operating System 18.1
+		○ Frontend 20260624.6
+	• Folgende Integration ist aus meiner Sicht notwendig
+		○ Tasmota - Mit dieser Integration können Tasmota-Geräte über MQTT überwacht werden.
+	• Folgende Apps werden benötigt:
+		○ Mosquito MQTT Broker 7.1.0
+		○ MQTT Explorer 1.0.3 (Hilfreich für Fehlersuche). Es gibt seit einiger Zeit auch ein MQTT-Client der unter Windows oder Linux betrieben werden kann ([Link](https://mqtt-explorer.com/)). Ebenfalls sehr empfehlenswert.
+
+gPlugM IoT-Adapter
+	• Modell: gPlugM (Tasmota Version: 14.5.0 [tasmota32])
