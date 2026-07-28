@@ -5,6 +5,8 @@ Per Zufall bin ich auf [Produkte der Firma Gantrisch Energie AG](https://gplug.c
 
 Diese Dokumentation beschreibt die Integration auf der Test Plattform von Home Assistant. Sie ist eine Ergänzung zu den bestehenden Dokumentationen der Firma Gantrisch Energie AG und soll weiteren zukünftigen Benutzern die Integration erleichtern. Die Dokumentation widerspiegelt meinen Stand des Wissens vom Juli 2026.
 
+<img width="1887" height="600" alt="E450-gPlugM" src="https://github.com/user-attachments/assets/0296bdc0-0e97-41cd-9108-8a2ea75d7420" />
+
 
 
 # Ist Zustand
