@@ -5,7 +5,7 @@ Per Zufall bin ich auf [Produkte der Firma Gantrisch Energie AG](https://gplug.c
 
 Diese Dokumentation beschreibt die Integration auf der Test Plattform von Home Assistant. Sie ist eine Ergänzung zu den bestehenden Dokumentationen der Firma Gantrisch Energie AG und soll weiteren zukünftigen Benutzern die Integration erleichtern. Die Dokumentation widerspiegelt meinen Stand des Wissens vom Juli 2026.
 
-<img width="1832" height="754" alt="grafik" src="https://github.com/user-attachments/assets/c32c3e46-549d-4f90-b580-7d091ff2df52" />
+
 
 # Ist Zustand
 Als IoT-Adapter für den Landis + Gyr (L+G) Smart Meter E450 eignet sich das [Produkt gPlugM](https://gplug.ch/produkte/gplugm/).
