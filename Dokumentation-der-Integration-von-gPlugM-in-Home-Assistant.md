@@ -16,9 +16,9 @@ Folgende Komponenten und Software Versionen werden eingesetzt
 * Landis & Gyr E450
 
 ### Home Assistant
-- 2026.07 Bestehend aus:
- - Core 2026.7.4
-		○ Supervisor 2026.07.3
+* 2026.07 Bestehend aus:
+  * Core 2026.7.4
+Supervisor 2026.07.3
 		○ Operating System 18.1
 		○ Frontend 20260624.6
 * Folgende Integration ist aus meiner Sicht notwendig
