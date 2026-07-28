@@ -17,7 +17,7 @@ Folgende Komponenten und Software Versionen werden eingesetzt
 
 ### Home Assistant
 * 2026.07 Bestehend aus:
-		○ Core 2026.7.4
+** Core 2026.7.4
 		○ Supervisor 2026.07.3
 		○ Operating System 18.1
 		○ Frontend 20260624.6
