@@ -1,5 +1,7 @@
-| Version  | Änderung      | Datum     | Autor             |
-| :------: |:-------------:| ---------:| -----------------:|
+# Versionskontrolle
+
+| Version  | Änderung     | Datum      | Autor             |
+| :------: |:-------------| :----------| -----------------:|
 | 2.0      | Wiki Version | 29.07.2026 | Hans Peter Durand |
 
 # Ausgangslage
