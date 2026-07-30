@@ -130,7 +130,7 @@ Dies kann mit dem MQTT Explorer überprüft/verifiziert werden:
 ### Interessant
 MQTT-Topics die einen Präfix "homeassistant" aufweisen, werden automatisch durch Home Assistant erkannt und in Home Assistant übernommen (dieser Umstand trifft in unserem Fall nur zu, wenn die Tasmota Integration auf Home Assistant installiert ist).
 
-**Topics mit einem anderen Präfix müssen manuell konfiguriert werden bzw. werden durch die zugehörige App (z.B.: bei der Home Assistant App Zigbee2MQTT) konfiguriert.** 
+**Topics mit einem anderen Präfix müssen manuell konfiguriert werden bzw. werden durch die zugehörige App (z.B.: bei der Home Assistant App [Zigbee2MQTT](https://www.zigbee2mqtt.io/)) konfiguriert.** 
 
 Bei der manuellen Konfiguration unterscheidet man zwischen einer temporären und einer dauerhaften Konfiguration:
 
