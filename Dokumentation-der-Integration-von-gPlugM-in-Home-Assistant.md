@@ -117,3 +117,11 @@ Die Werte für Topic bzw. Fulltopic sind hier vorgegeben
 
 (User und Passwort sind in der MQTT zugehörigen Dokumentation aufgeführt)
 
+<img width="378" height="737" alt="mqtt" src="https://github.com/user-attachments/assets/5b20dc55-1f7c-4077-b6a5-f68866076085" />
+
+In meinem Fall lautet der Topic: "tele/gPlugM_43DC2C"
+
+Dies kann mit dem MQTT-Explorer überprüft/verifiziert werden:
+
+<img width="2450" height="630" alt="mqttex" src="https://github.com/user-attachments/assets/e26c0d29-092c-45bc-be17-6b74f26a1276" />
+
