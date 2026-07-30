@@ -37,3 +37,23 @@ Folgende Komponenten und Software Versionen werden eingesetzt
 
 ### gPlugM IoT-Adapter
 * Modell: gPlugM (Tasmota Version: 15.3.0 [tasmota32])
+
+## IP-/WLAN-Netzwerk
+Die Kommunikation mit Home Assistant bzw. der Management Schnittstelle des gPlugM IoT-Adapters erfolgt mittels einer WLAN-Verbindung. 
+* In meinem Fall wird dabei ein dediziertes WLAN (mit eigener SSID "Telemetrie" ) genutzt.
+* Die WLAN-Verbindung zwischen dem gPlugM IoT Adapter und dem WLAN Access Point ist verschlüsselt.
+* Es wird ein IPv4 Subnetz gemäss [RFC 1918](https://www.rfc-editor.org/rfc/rfc1918.html) verwendet. 
+* Der Zugriff auf dieses Subnetz vom Internet aus ist nicht möglich.
+
+# Vorgehen
+Folgende Arbeitsschritte wurde ausgeführt
+1. Kontaktaufnahme mit dem Energiedienstleister mit dem Ziel:
+		a. Eine Ansprechperson zu erhalten
+		b. Um zu erfahren welche Informationen der Stromlieferant bzw. der Smart Meter liefert bzw. zu Verfügung stellt.
+		c. Um Technische Fragen/Probleme bei der Betriebsaufnahme abzuklären
+1. Anschluss des gPlugM IoT-Adapters an das WLAN bzw. Die Integration in das IP-Netzwerk.
+Anschluss des gPlugM IoT-Adapters an den Smart Meter und anschliessend der Verbindungstest zwischen dem Smart Meter und dem gPlugM IoT Adapter.
+Konfiguration der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz via MQTT.
+Test der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz auf Stufe Netzwerk als auch Stufe MQTT mittels dem MQTT Explorer.
+Anpassungen/Konfiguration der Home Assistant Umgebung
+Konfiguration / Anpassung des Energie Dashboards.
