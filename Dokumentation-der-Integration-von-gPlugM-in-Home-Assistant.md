@@ -1,3 +1,5 @@
+
+<img width="780" height="1795" alt="mitinfo" src="https://github.com/user-attachments/assets/ac661499-49b6-484f-b1f8-5de4cb7546a2" />
 # Versionskontrolle
 
 | Version  | Änderung     | Datum      | Autor             |
@@ -95,3 +97,4 @@ Auf Anraten des Supports von Gantrisch Energie AG wurde überprüft, ob überhau
 dem Smart Meter und dem gPlugM IoT Adapter stattfindet. Die entsprechenden Informationen zum Vorgehen sind hier zu finden: [Smart Meter Daten prüfen](https://gplug.ch/blog/smart-meter-daten-pruefen/).
 
 Dank dem Support (Merci Herr Hüni!) konnte festgestellt werden, dass die Daten verschlüsselt übertragen werden. In einem ersten Schritt konnte das Problem dadurch behoben werden, dass die Verschlüsselung durch den Energielieferanten ausgeschaltet wurde (Smart Meter und gPlugM IoT Adapter sind nur wenige m voneinander entfernt installiert. Der physische Zugriff auf beide Geräte ist abgesichert). Nachdem die Verschlüsselung ausgeschaltet wurde, sind nun auf der Konsole des gPlugM IoT Adapters die durch den Smart Meter gelieferten Daten ersichtlich.
+<img width="780" height="1795" alt="mitinfo" src="https://github.com/user-attachments/assets/b0f0d3f1-eaff-439e-8af1-d504bf8bd68f" />
