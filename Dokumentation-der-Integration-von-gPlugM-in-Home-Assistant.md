@@ -100,7 +100,20 @@ Dank dem Support (Merci Herr Hüni!) konnte festgestellt werden, dass die Daten 
 ## Die Integration Tasmota
 Mit der Spätestens jetzt wird die Integration "Tasmota" interessant. Damit können Tasmota-Geräte vie MQTT gesteuert/überwacht werden. Die Integration ist recht einfach:
 
-<img width="1012" height="748" alt="tas1" src="https://github.com/user-attachments/assets/8d783098-d056-47fc-8226-b706688a0c09" />
+<img width="506" height="374" alt="tas1" src="https://github.com/user-attachments/assets/8d783098-d056-47fc-8226-b706688a0c09" />
 
-<img width="947" height="418" alt="Tas2" src="https://github.com/user-attachments/assets/225faeb3-22ac-4e64-b3eb-1d603c07342f" />
+<img width="474" height="209" alt="Tas2" src="https://github.com/user-attachments/assets/225faeb3-22ac-4e64-b3eb-1d603c07342f" />
+
+# Konfiguration der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz via MQTT
+
+Für die Integration des gPlugM IoT Adapter wird ein MQTT-Broker benötigt. Der Mosquito MQTT-Broker ist bereits seit einiger Zeit auf beiden Home Assistant Instanzen (Test und Produktion) installiert und in Betrieb. Für die Integration des gPlugM IoT Adapters wird ein entsprechender User mit Passwort benötigt. Die benötigten Parameter können nun auf der Konsole des gPlugM IoT Adapters konfiguriert werden.
+
+IPv4 Adresse: 192.168.178.232
+Port Nr.: 1883 
+Benutzer: xxxx
+Passwort: xxxx
+Die Werte für Topic bzw. Fulltopic sind hier vorgegeben
+
+
+(User und Passwort sind in der MQTT zugehörigen Dokumentation aufgeführt)
 
