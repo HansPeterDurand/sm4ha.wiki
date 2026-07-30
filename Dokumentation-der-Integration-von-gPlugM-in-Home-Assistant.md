@@ -57,4 +57,26 @@ Folgende Arbeitsschritte wurde ausgeführt
 5. Test der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz auf Stufe Netzwerk als auch Stufe MQTT mittels dem MQTT Explorer.
 6. Anpassungen/Konfiguration der Home Assistant Umgebung
 7. Konfiguration / Anpassung des Energie Dashboards.
+# Kontaktaufnahme mit dem Energiedienstleister
+Der Energielieferant (Energie Thun AG) stellt 1/4 jährlich Rechnung für den Bezug von Strom, Wasser und Gas. Detaillierte Informationen stehen im Moment (März 2026) auf dem Endkundenportal nicht bzw. noch nicht zu Verfügung. Mein Anliegen für die Nutzung der Schnittstelle des Smart Meters formulierte ich mittels einer Supportanfrage via E-Mail an die Energie Thun AG.
 
+Der Smart Meter Landis & Gyr E450 ist in der Lage diverse Informationen zum Thema Energieverbrauch bzw. Energielieferung über die Endkundenschnittstelle zu Verfügung zu stellen. Bei der für den gPlugM IoT Adapter genutzten Kundenschnittstelle handelt es sich um die M-Bus Schnittstelle (Feldbus). Informationen dazu sind über folgende Links verfügbar:
+
+Informationen zum Thema M-Bus
+https://de.wikipedia.org/wiki/M-Bus_(Feldbus)
+https://m-bus.com/
+
+Informationen der Firma Landis & Gyr
+https://www.landisgyr.ch/webfoo/wp-content/uploads/2025/03/LandisGyr_Standard-CIP-Liste.pdf
+
+Sehr interessant: Branchenempfehlung Strommarkt Schweiz - Standards Kundenschnittstelle für intelligente Messsysteme
+https://www.strom.ch/de/media/15467/download
+
+Messwerte wie Energiemengen (Zählerstände) oder Leistungswerte werden über so genannte OBIS-Kennziffern/Codes gekennzeichnet.
+
+Informationen zum Thema OBIS-Kennziffern/Codes
+[OBIS codes - OneMeter Documentation](https://onemeter.com/docs/device/obis/)
+
+[IEC 62056-6-1:2023 - IEC 62056-6-1:2023](https://cdn.standards.iteh.ai/samples/104764/8356233bf80942e9ba6d5ac9cbdf3af0/IEC-62056-6-1-2023.pdf)
+
+Erklärvideo auf YouTube: [OBIS-Kennziffer einfach erklärt](https://youtu.be/3MBf2GEXTHQ?si=Ti963HoSTKP2gsR0)
