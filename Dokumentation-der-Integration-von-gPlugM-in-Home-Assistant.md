@@ -96,3 +96,8 @@ dem Smart Meter und dem gPlugM IoT Adapter stattfindet. Die entsprechenden Infor
 
 Dank dem Support (Merci Herr Hüni!) konnte festgestellt werden, dass die Daten verschlüsselt übertragen werden. In einem ersten Schritt konnte das Problem dadurch behoben werden, dass die Verschlüsselung durch den Energielieferanten ausgeschaltet wurde (Smart Meter und gPlugM IoT Adapter sind nur wenige m voneinander entfernt installiert. Der physische Zugriff auf beide Geräte ist abgesichert). Nachdem die Verschlüsselung ausgeschaltet wurde, sind nun auf der Konsole des gPlugM IoT Adapters die durch den Smart Meter gelieferten Daten ersichtlich.
 <img width="390" height="900" alt="mitinfo" src="https://github.com/user-attachments/assets/b0f0d3f1-eaff-439e-8af1-d504bf8bd68f" />
+
+## Die Integration Tasmota
+Mit der Spätestens jetzt wird die Integration "Tasmota" interessant. Damit können Tasmota-Geräte vie MQTT gesteuert/überwacht werden. Die Integration ist recht einfach:
+<img width="2014" height="1496" alt="tas1" src="https://github.com/user-attachments/assets/8d783098-d056-47fc-8226-b706688a0c09" />
+<img width="1895" height="836" alt="Tas2" src="https://github.com/user-attachments/assets/225faeb3-22ac-4e64-b3eb-1d603c07342f" />
