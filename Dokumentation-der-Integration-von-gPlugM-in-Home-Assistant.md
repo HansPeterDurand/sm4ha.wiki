@@ -99,5 +99,5 @@ Dank dem Support (Merci Herr Hüni!) konnte festgestellt werden, dass die Daten 
 
 ## Die Integration Tasmota
 Mit der Spätestens jetzt wird die Integration "Tasmota" interessant. Damit können Tasmota-Geräte vie MQTT gesteuert/überwacht werden. Die Integration ist recht einfach:
-<img width="2014" height="1496" alt="tas1" src="https://github.com/user-attachments/assets/8d783098-d056-47fc-8226-b706688a0c09" />
-<img width="1895" height="836" alt="Tas2" src="https://github.com/user-attachments/assets/225faeb3-22ac-4e64-b3eb-1d603c07342f" />
+<img width="1012" height="748" alt="tas1" src="https://github.com/user-attachments/assets/8d783098-d056-47fc-8226-b706688a0c09" />
+<img width="947" height="418" alt="Tas2" src="https://github.com/user-attachments/assets/225faeb3-22ac-4e64-b3eb-1d603c07342f" />
