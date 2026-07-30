@@ -138,4 +138,5 @@ Bei der manuellen Konfiguration unterscheidet man zwischen einer temporären und
 * Dauerthaft: Um ein dauerhaftes Abonnement für ein MQTT-Topic zu erstellen, muss die Konfiguration in Home Assistant angepasst werden. Dies geschieht in der Regel über die configuration.yaml-Datei.
 
 ### Temporäre, manuelle Konfiguration
-Die manuelle Konfiguration erfolgt über die Benutzeroberfläche des Mosquito MQTT Brokers:  "Einstellungen / Geräte & Dienste" danach wird die Integration MQTT gewählt. In den MQTT-Einstellungen kann dann das MQTT-Topic (in unserem Falle: "tele/gPlugM_43DC2C/SENSOR" abonniert werden.
+Die manuelle Konfiguration erfolgt über die Benutzeroberfläche des Mosquito MQTT Brokers:  _"Einstellungen / Geräte & Dienste"_ danach wird die Integration MQTT gewählt. In den MQTT-Einstellungen kann dann das MQTT-Topic (in unserem Falle: **"tele/gPlugM_43DC2C/SENSOR**" abonniert werden.
+<img width="1104" height="1260" alt="Abo" src="https://github.com/user-attachments/assets/2dd53ad2-9e7f-4f16-b08f-b87c2addbde2" />
