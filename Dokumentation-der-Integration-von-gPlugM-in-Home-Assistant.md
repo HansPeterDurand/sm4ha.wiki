@@ -121,7 +121,7 @@ Die Werte für Topic bzw. Fulltopic sind hier vorgegeben
 
 In meinem Fall lautet der Topic: "tele/gPlugM_43DC2C"
 
-Dies kann mit dem MQTT-Explorer überprüft/verifiziert werden:
+Dies kann mit dem MQTT Explorer überprüft/verifiziert werden:
 
-<img width="1225" height="315" alt="mqttex" src="https://github.com/user-attachments/assets/e26c0d29-092c-45bc-be17-6b74f26a1276" />
+<img width="1225" height="280" alt="mqttex" src="https://github.com/user-attachments/assets/e26c0d29-092c-45bc-be17-6b74f26a1276" />
 
