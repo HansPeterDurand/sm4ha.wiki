@@ -123,5 +123,19 @@ In meinem Fall lautet der Topic: "tele/gPlugM_43DC2C"
 
 Dies kann mit dem MQTT Explorer überprüft/verifiziert werden:
 
-<img width="1225" height="280" alt="mqttex" src="https://github.com/user-attachments/assets/e26c0d29-092c-45bc-be17-6b74f26a1276" />
+<img width="1225" height="250" alt="mqttex" src="https://github.com/user-attachments/assets/e26c0d29-092c-45bc-be17-6b74f26a1276" />
 
+## Konfiguration des bzw. der MQTT Topics
+
+### Interessant
+MQTT-Topics die einen Präfix "homeassistant" aufweisen, werden automatisch durch Home Assistant erkannt und in Home Assistant übernommen (dieser Umstand trifft in unserem Fall nur zu, wenn die Tasmota Integration auf Home Assistant installiert ist).
+
+**Topics mit einem anderen Präfix müssen manuell konfiguriert werden bzw. werden durch die zugehörige App (z.B.: bei der Home Assistant App Zigbee2MQTT) konfiguriert.** 
+
+Bei der manuellen Konfiguration unterscheidet man zwischen einer temporären und einer dauerhaften Konfiguration:
+
+* Temporär: Die Konfiguration erfolgt über die Benutzeroberfläche des Mosquitto MQTT Brokers. Nach einem Neustart von Home Assistant bzw. von MQTT geht diese Konfiguration verloren b.z.w. muss neu gemacht werden.
+* Dauerthaft: Um ein dauerhaftes Abonnement für ein MQTT-Topic zu erstellen, muss die Konfiguration in Home Assistant angepasst werden. Dies geschieht in der Regel über die configuration.yaml-Datei.
+
+### Temporäre, manuelle Konfiguration
+Die manuelle Konfiguration erfolgt über die Benutzeroberfläche des Mosquito MQTT Brokers:  "Einstellungen / Geräte & Dienste" danach wird die Integration MQTT gewählt. In den MQTT-Einstellungen kann dann das MQTT-Topic (in unserem Falle: "tele/gPlugM_43DC2C/SENSOR" abonniert werden.
