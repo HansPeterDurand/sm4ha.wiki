@@ -80,3 +80,5 @@ Informationen zum Thema OBIS-Kennziffern/Codes
 [IEC 62056-6-1:2023 - IEC 62056-6-1:2023](https://cdn.standards.iteh.ai/samples/104764/8356233bf80942e9ba6d5ac9cbdf3af0/IEC-62056-6-1-2023.pdf)
 
 Erklärvideo auf YouTube: [OBIS-Kennziffer einfach erklärt](https://youtu.be/3MBf2GEXTHQ?si=Ti963HoSTKP2gsR0)
+
+<img width="1254" height="104" alt="image" src="https://github.com/user-attachments/assets/8b5ba4b5-42dc-412c-9a40-e43b80870a86" />
