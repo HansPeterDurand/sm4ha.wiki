@@ -48,10 +48,10 @@ Die Kommunikation mit Home Assistant bzw. der Management Schnittstelle des gPlug
 # Vorgehen
 Folgende Arbeitsschritte wurde ausgeführt
 1. Kontaktaufnahme mit dem Energiedienstleister mit dem Ziel:
-		a. Eine Ansprechperson zu erhalten
-		b. Um zu erfahren welche Informationen der Stromlieferant bzw. der Smart Meter liefert bzw. zu Verfügung stellt.
-		c. Um Technische Fragen/Probleme bei der Betriebsaufnahme abzuklären
-1. Anschluss des gPlugM IoT-Adapters an das WLAN bzw. Die Integration in das IP-Netzwerk.
+   1. Eine Ansprechperson zu erhalten
+   2. Um zu erfahren welche Informationen der Stromlieferant bzw. der Smart Meter liefert bzw. zu Verfügung stellt.
+   3. Um Technische Fragen/Probleme bei der Betriebsaufnahme abzuklären
+2. Anschluss des gPlugM IoT-Adapters an das WLAN bzw. Die Integration in das IP-Netzwerk.
 Anschluss des gPlugM IoT-Adapters an den Smart Meter und anschliessend der Verbindungstest zwischen dem Smart Meter und dem gPlugM IoT Adapter.
 Konfiguration der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz via MQTT.
 Test der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz auf Stufe Netzwerk als auch Stufe MQTT mittels dem MQTT Explorer.
