@@ -11,7 +11,7 @@ Per Zufall bin ich auf [Produkte der Firma Gantrisch Energie AG](https://gplug.c
 
 Diese Dokumentation beschreibt die Integration auf der Test Plattform von Home Assistant. Sie ist eine Ergänzung zu den bestehenden Dokumentationen der Firma Gantrisch Energie AG und soll weiteren zukünftigen Benutzern die Integration erleichtern. Die Dokumentation widerspiegelt meinen Stand des Wissens vom Juli 2026.
 
-<img width="1887" height="600" alt="E450-gPlugM" src="https://github.com/user-attachments/assets/0296bdc0-0e97-41cd-9108-8a2ea75d7420" />
+<img width="1887" height="500" alt="E450-gPlugM" src="https://github.com/user-attachments/assets/0296bdc0-0e97-41cd-9108-8a2ea75d7420" />
 
 
 
@@ -52,8 +52,9 @@ Folgende Arbeitsschritte wurde ausgeführt
    2. Um zu erfahren welche Informationen der Stromlieferant bzw. der Smart Meter liefert bzw. zu Verfügung stellt.
    3. Um Technische Fragen/Probleme bei der Betriebsaufnahme abzuklären
 2. Anschluss des gPlugM IoT-Adapters an das WLAN bzw. Die Integration in das IP-Netzwerk.
-Anschluss des gPlugM IoT-Adapters an den Smart Meter und anschliessend der Verbindungstest zwischen dem Smart Meter und dem gPlugM IoT Adapter.
-Konfiguration der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz via MQTT.
-Test der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz auf Stufe Netzwerk als auch Stufe MQTT mittels dem MQTT Explorer.
-Anpassungen/Konfiguration der Home Assistant Umgebung
-Konfiguration / Anpassung des Energie Dashboards.
+3. Anschluss des gPlugM IoT-Adapters an den Smart Meter und anschliessend der Verbindungstest zwischen dem Smart Meter und dem gPlugM IoT Adapter.
+4. Konfiguration der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz via MQTT.
+5. Test der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz auf Stufe Netzwerk als auch Stufe MQTT mittels dem MQTT Explorer.
+6. Anpassungen/Konfiguration der Home Assistant Umgebung
+7. Konfiguration / Anpassung des Energie Dashboards.
+
