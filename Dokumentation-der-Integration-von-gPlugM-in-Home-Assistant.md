@@ -139,4 +139,4 @@ Bei der manuellen Konfiguration unterscheidet man zwischen einer temporären und
 
 ### Temporäre, manuelle Konfiguration
 Die manuelle Konfiguration erfolgt über die Benutzeroberfläche des Mosquito MQTT Brokers:  _"Einstellungen / Geräte & Dienste"_ danach wird die Integration MQTT gewählt. In den MQTT-Einstellungen kann dann das MQTT-Topic (in unserem Falle: **"tele/gPlugM_43DC2C/SENSOR**" abonniert werden.
-<img width="1104" height="1260" alt="Abo" src="https://github.com/user-attachments/assets/2dd53ad2-9e7f-4f16-b08f-b87c2addbde2" />
+<img width="552" height="630" alt="Abo" src="https://github.com/user-attachments/assets/2dd53ad2-9e7f-4f16-b08f-b87c2addbde2" />
