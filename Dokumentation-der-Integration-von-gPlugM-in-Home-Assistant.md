@@ -81,4 +81,7 @@ Informationen zum Thema OBIS-Kennziffern/Codes
 
 Erklärvideo auf YouTube: [OBIS-Kennziffer einfach erklärt](https://youtu.be/3MBf2GEXTHQ?si=Ti963HoSTKP2gsR0)
 
-<img width="1254" height="104" alt="image" src="https://github.com/user-attachments/assets/8b5ba4b5-42dc-412c-9a40-e43b80870a86" />
+# Anschluss des gPlugM IoT-Adapters an das IP-Netzwerk (WLAN-Verbindung)
+Das dedizierte Telemetrie WLAN (mit der SSID: "Telemetrie") wurde auf dem gPlugM IoT Adapter konfiguriert.
+<img width="392" height="791" alt="image" src="https://github.com/user-attachments/assets/6cf8f520-2e9b-4ae8-a48e-7c5850413362" />
+
