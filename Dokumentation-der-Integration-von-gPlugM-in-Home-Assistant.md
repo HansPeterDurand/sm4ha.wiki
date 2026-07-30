@@ -83,5 +83,10 @@ Erklärvideo auf YouTube: [OBIS-Kennziffer einfach erklärt](https://youtu.be/3M
 
 # Anschluss des gPlugM IoT-Adapters an das IP-Netzwerk (WLAN-Verbindung)
 Das dedizierte Telemetrie WLAN (mit der SSID: "Telemetrie") wurde auf dem gPlugM IoT Adapter konfiguriert.
+
 <img width="200" height="400" alt="wlan" src="https://github.com/user-attachments/assets/0bf8ac4b-6312-4dab-9f43-9a3e4e59cf34" />
 
+# Anschluss des gPlugM IoT-Adapters an den Smart Meter 
+Sobald die Schnittstelle durch den Stromlieferanten freigeschaltet wurde, kann der gPlugM IoT Adapter an das Smart Meter angeschlossen werden. Die ersten Resultate war nicht gerade viel versprechend. Das Web Interface des gPlugM IoT Adapters zeigten keine Informationen an:
+
+<img width="1171" height="1031" alt="noinfo" src="https://github.com/user-attachments/assets/81973ba8-dd6e-427d-8ea2-fb8d2fd460e2" />
