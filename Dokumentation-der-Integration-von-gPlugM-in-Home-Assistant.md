@@ -144,3 +144,14 @@ Die manuelle Konfiguration erfolgt über die Benutzeroberfläche des Mosquito MQ
 
 ### Dauerhafte, manuelle Konfiguration
 Die Konfiguration wird in der Datei configuration.yaml vorgenommen. Dabei wird das Attribut ["state_topic"](https://www.home-assistant.io/integrations/sensor.mqtt/) verwendet.
+
+```
+homeassistant:
+  customize:
+    sensor.gplugm_z_ei:
+      state_topic: "tele/gPlugM_43DC2C/SENSOR"
+      unit_of_measurement: "kWh"
+      device_class: energy
+      state_class: total_increasing
+
+```
