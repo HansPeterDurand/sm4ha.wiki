@@ -155,3 +155,5 @@ homeassistant:
       state_class: total_increasing
 
 ```
+
+Im obigen Beipiel wurden weiter Anpassungen/Konfigurationen vorgenommen. Diese sind notwendig und werden im nachfolgenden Kapitel "Anpassungen/Konfiguration der Home Assistant Umgebung" besprochen.
