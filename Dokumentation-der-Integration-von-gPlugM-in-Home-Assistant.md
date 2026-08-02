@@ -166,24 +166,3 @@ Fazit:
 Autodiscovery von MQTT Topics ist möglich und funktioniert auch einwandfrei, insofern die geforderten Randbedingungen erfüllt sind. Gemäss meinem heutigen Wissensstand sind diese Bedingungen erfüllt.
 
 Hier eine (eben nicht kurze) Beschreibung zum Thema Autodiscovery, die ich von Google Gemini "erhalten" habe
-
-_Der Unterschied zwischen den beiden Autodiscovery-Varianten in Home Assistant liegt im Grunde darin, wer das Sagen hat und wie die Geräte-Informationen formatiert sind._
-_Beide nutzen MQTT im Hintergrund, aber sie sprechen eine andere "Sprache"._
-**_Der direkte Vergleich_**
-_1. Das klassische MQTT Autodiscovery (Home Assistant Standard)_
-	_* Wie es funktioniert: Das ist das allgemeine Protokoll, das von Home Assistant vorgegeben wird. Jedes beliebige Smart-Home-Gerät (egal ob Tasmota, ein selbstgebauter Arduino oder ein Zigbee2MQTT-Gateway) kann eine Nachricht an ein bestimmtes Thema (meistens homeassistant/...) senden. In dieser Nachricht steht im JSON-Format: "Hallo, ich bin ein Temperatursensor, das ist mein Name und auf diesem MQTT-Kanal sende ich meine Daten."_
-	_* Vorteil: Extrem flexibel. Es ist der universelle Standard für alles, was kein eigenes Home Assistant-Addon hat._
-	_* Nachteil für Tasmota: Der Tasmota-Chip muss die Struktur von Home Assistant exakt nachbauen. Das verbraucht auf den kleinen ESP8266-Chips recht viel Speicher und Rechenleistung._
-_2. Das Tasmota Autodiscovery (Die heute native Tasmota-Integration)_
-	_* Wie es funktioniert: Hier nutzt Home Assistant die offizielle Tasmota-Integration. Tasmota-Geräte senden standardmäßig ein eigenes Entdeckungs-Signal auf dem MQTT-Kanal tasmota/discovery/. Die Tasmota-Integration in Home Assistant lauscht speziell auf dieses Signal, versteht die Tasmota-eigene Struktur perfekt und legt das Gerät sofort an._
-	_* Vorteil: Perfekt auf Tasmota abgestimmt. Es unterstützt herstellerseitig komplexe Geräte (wie Tasmota-Schalter, Dimmer oder Relais) viel stabiler. Zudem spart es Ressourcen auf dem Gerät selbst, weil Tasmota keine "fremden" HA-Formate emulieren muss._
-	_* Wichtige Einstellung: Damit das funktioniert, muss in der Tasmota-Konsole der Befehl SetOption19 0 aktiv sein (das ist bei neueren Tasmota-Versionen der Standard)._
-_Kurz gesagt: Früher hat Tasmota sich so verstellt, dass es wie ein allgemeines MQTT-Gerät aussah (SetOption19 1). Heute nutzt man die offizielle Tasmota-Integration (SetOption19 0), bei der Home Assistant Tasmota direkt an der eigenen "Stimme" erkennt._
-_Wo kann ich mich weiter dazu informieren?_
-_Für die tiefergehende Einrichtung und Hintergrundinfos sind diese offiziellen Dokumentationen die besten Anlaufstellen:_
-	_· Für Tasmota-Geräte (Empfohlener Weg):_
-_Die offizielle [Tasmota Dokumentation für Home Assistant](https://tasmota.github.io/docs/Home-Assistant/) erklärt genau, wie die native Integration funktioniert und welche Konsolenbefehle (wie z. B. SetOption30 um zu definieren, ob ein Relais ein Licht oder ein Schalter ist) wichtig sind._
-	_· Für die Home Assistant Seite der Integration:_
-_In der [Home Assistant Tasmota Integration Anleitung](https://www.home-assistant.io/integrations/tasmota/) siehst du, welche Voraussetzungen deine Tasmota-Firmware erfüllen muss (mindestens Version 9.2)._
-	_· Falls du eigene Geräte via MQTT einbinden willst:_
-_Wenn du wissen möchtest, wie das allgemeine Protokoll aufgebaut ist (z.B. für DIY-Projekte), hilft dir die [Home Assistant MQTT Discovery Dokumentation](https://www.home-assistant.io/integrations/mqtt/#mqtt-discovery)._
