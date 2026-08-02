@@ -108,14 +108,14 @@ Mit der Spätestens jetzt wird die Integration "Tasmota" interessant. Damit kön
 
 Für die Integration des gPlugM IoT Adapter wird ein MQTT-Broker benötigt. Der Mosquito MQTT-Broker ist bereits seit einiger Zeit auf beiden Home Assistant Instanzen (Test und Produktion) installiert und in Betrieb. Für die Integration des gPlugM IoT Adapters wird ein entsprechender User mit Passwort benötigt. Die benötigten Parameter können nun auf der Konsole des gPlugM IoT Adapters konfiguriert werden.
 
-IPv4 Adresse: 192.168.178.232
-Port Nr.: 1883 
-Benutzer: xxxx
-Passwort: xxxx
-Die Werte für Topic bzw. Fulltopic sind hier vorgegeben
+* IPv4 Adresse: 192.168.178.232
+* Port Nr.: 1883 
+* Benutzer: xxxx
+* Passwort: xxxx
+* Die Werte für Topic bzw. Fulltopic sind hier vorgegeben
 
 
-(User und Passwort sind in der MQTT zugehörigen Dokumentation aufgeführt)
+_(User und Passwort sind in der MQTT zugehörigen Dokumentation aufgeführt)_
 
 <img width="200" height="400" alt="mqtt" src="https://github.com/user-attachments/assets/5b20dc55-1f7c-4077-b6a5-f68866076085" />
 
@@ -141,3 +141,6 @@ Bei der manuellen Konfiguration unterscheidet man zwischen einer temporären und
 Die manuelle Konfiguration erfolgt über die Benutzeroberfläche des Mosquito MQTT Brokers:  _"Einstellungen / Geräte & Dienste"_ danach wird die Integration MQTT gewählt. In den MQTT-Einstellungen kann dann das MQTT-Topic (in unserem Falle: **"tele/gPlugM_43DC2C/SENSOR**" abonniert werden.
 
 <img width="552" height="630" alt="Abo" src="https://github.com/user-attachments/assets/2dd53ad2-9e7f-4f16-b08f-b87c2addbde2" />
+
+### Dauerhafte, manuelle Konfiguration
+Die Konfiguration wird in der Datei configuration.yaml vorgenommen. Dabei wird das Attribut ["state_topic"](https://www.home-assistant.io/integrations/sensor.mqtt/) verwendet.
