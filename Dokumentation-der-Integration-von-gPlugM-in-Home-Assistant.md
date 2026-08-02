@@ -167,6 +167,7 @@ Autodiscovery von MQTT Topics ist möglich und funktioniert auch einwandfrei, in
 
 Hier eine (eben nicht kurze) Beschreibung zum Thema Autodiscovery, die ich von Google Gemini "erhalten" habe
 
+#### Begin - Google Gemini
 Der Unterschied zwischen den beiden Autodiscovery-Varianten in Home Assistant liegt im Grunde darin, wer das Sagen hat und wie die Geräte-Informationen formatiert sind.
 Beide nutzen MQTT im Hintergrund, aber sie sprechen eine andere "Sprache".
 Der direkte Vergleich
@@ -187,3 +188,4 @@ Die offizielle [Tasmota Dokumentation für Home Assistant](https://tasmota.githu
 In der [Home Assistant Tasmota Integration Anleitung](https://www.home-assistant.io/integrations/tasmota/) siehst du, welche Voraussetzungen deine Tasmota-Firmware erfüllen muss (mindestens Version 9.2).
 * Falls du eigene Geräte via MQTT einbinden willst:
 Wenn du wissen möchtest, wie das allgemeine Protokoll aufgebaut ist (z.B. für DIY-Projekte), hilft dir die [Home Assistant MQTT Discovery Dokumentation](https://www.home-assistant.io/integrations/mqtt/#mqtt-discovery).
+#### End - Google Gemini
