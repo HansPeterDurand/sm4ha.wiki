@@ -275,3 +275,50 @@ Interessant sind die Helpers in Home Assistant. Sie sind ein sehr nützliches To
 https://www.home-assistant.io/integrations/utility_meter/
  
 Die nachfolgend aufgeführten Helpers nutzen folgende Entitäten:
+
+* sensor.gplugm_z_ei
+* sensor.gplugm_z_ei1
+* sensor.gplugm_z_ei2
+
+```yaml
+utility_meter:
+  energy_in_daily_ei:
+    source: sensor.gplugm_z_ei
+    cycle: daily
+  energy_in_weekly_ei:
+    source: sensor.gplugm_z_ei
+    cycle: weekly
+  energy_in_monthly_ei:
+    source: sensor.gplugm_z_ei
+    cycle: monthly
+  energy_in_yearly_ei:
+    source: sensor.gplugm_z_ei
+    cycle: yearly
+ 
+  energy_in_daily_ei1:
+    source: sensor.gplugm_z_ei1
+    cycle: daily
+  energy_in_weekly_ei1:
+    source: sensor.gplugm_z_ei1
+    cycle: weekly
+  energy_in_monthly_ei1:
+    source: sensor.gplugm_z_ei1
+    cycle: monthly
+  energy_in_yearly_ei1:
+    source: sensor.gplugm_z_ei1
+    cycle: yearly
+ 
+  energy_in_daily_ei2:
+    source: sensor.gplugm_z_ei2
+    cycle: daily
+  energy_in_weekly_ei2:
+    source: sensor.gplugm_z_ei2
+    cycle: weekly
+  energy_in_monthly_ei2:
+    source: sensor.gplugm_z_ei2
+    cycle: monthly
+  energy_in_yearly_ei2:
+    source: sensor.gplugm_z_ei2
+    cycle: yearly
+```
+Tipp: Die Konfiguration bzw. Die YAML-Syntax unbedingt prüfen (mittels der Entwicklerwerkzeuge von Home Assistant)
