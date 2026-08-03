@@ -244,3 +244,22 @@ homeassistant:
       device_class: energy
       state_class: total_increasing
 ```
+
+Hier ein Ausschnitt (aus der Datei configuration.yaml) für die Messwerte in [kW] bzw. Entitäten:
+* sensor.gplugm_z_pi:
+* sensor.gplugm_z_po:
+
+```yaml
+homeassistant:
+  customize:
+    sensor.gplugm_z_pi:
+      state_topic: "tele/gPlugM_43DC2C/SENSOR"
+      unit_of_measurement: "kW"
+      device_class: power
+      state_class: measurement
+    sensor.gplugm_z_po:
+      state_topic: "tele/gPlugM_43DC2C/SENSOR"
+      unit_of_measurement: "kW"
+      device_class: power
+      state_class: measurement
+```
