@@ -59,7 +59,7 @@ Folgende Arbeitsschritte wurde ausgeführt
 6. Anpassungen/Konfiguration der Home Assistant Umgebung
 7. Konfiguration / Anpassung des Energie Dashboards.
 # Kontaktaufnahme mit dem Energiedienstleister
-Der Energielieferant (Energie Thun AG) stellt 1/4 jährlich Rechnung für den Bezug von Strom, Wasser und Gas. Detaillierte Informationen stehen im Moment (März 2026) auf dem Endkundenportal nicht bzw. noch nicht zu Verfügung. Mein Anliegen für die Nutzung der Schnittstelle des Smart Meters formulierte ich mittels einer Supportanfrage via E-Mail an die Energie Thun AG.
+Der Energielieferant (Energie Thun AG) stellt 1/4 jährlich Rechnung für den Bezug von Strom, Wasser und Gas. Ab Q2/2026 stehen den Kunden Informationen über den Energieverbrauch zu Verfügung. Mein Anliegen für die Nutzung der Schnittstelle des Smart Meters formulierte ich mittels einer Supportanfrage via E-Mail an die Energie Thun AG.
 
 Der Smart Meter Landis & Gyr E450 ist in der Lage diverse Informationen zum Thema Energieverbrauch bzw. Energielieferung über die Endkundenschnittstelle zu Verfügung zu stellen. Bei der für den gPlugM IoT Adapter genutzten Kundenschnittstelle handelt es sich um die M-Bus Schnittstelle (Feldbus). Informationen dazu sind über folgende Links verfügbar:
 
@@ -95,11 +95,11 @@ Sobald die Schnittstelle durch den Stromlieferanten freigeschaltet wurde, kann d
 Auf Anraten des Supports von Gantrisch Energie AG wurde überprüft, ob überhaupt ein Datentransfer zwischen
 dem Smart Meter und dem gPlugM IoT Adapter stattfindet. Die entsprechenden Informationen zum Vorgehen sind hier zu finden: [Smart Meter Daten prüfen](https://gplug.ch/blog/smart-meter-daten-pruefen/).
 
-Dank dem Support (Merci Herr Hüni!) konnte festgestellt werden, dass die Daten verschlüsselt übertragen werden. In einem ersten Schritt konnte das Problem dadurch behoben werden, dass die Verschlüsselung durch den Energielieferanten ausgeschaltet wurde (Smart Meter und gPlugM IoT Adapter sind nur wenige m voneinander entfernt installiert. Der physische Zugriff auf beide Geräte ist abgesichert). Nachdem die Verschlüsselung ausgeschaltet wurde, sind nun auf der Konsole des gPlugM IoT Adapters die durch den Smart Meter gelieferten Daten ersichtlich.
+Dank dem Support von Gantrisch Energie AG konnte festgestellt werden, dass die Daten verschlüsselt übertragen werden. In einem ersten Schritt konnte das Problem dadurch behoben werden, dass die Verschlüsselung durch den Energielieferanten ausgeschaltet wurde (Smart Meter und gPlugM IoT Adapter sind nur wenige m voneinander entfernt installiert. Der physische Zugriff auf beide Geräte ist abgesichert). Nachdem die Verschlüsselung ausgeschaltet wurde, sind nun auf der Konsole des gPlugM IoT Adapters die durch den Smart Meter gelieferten Daten ersichtlich.
 <img width="390" height="900" alt="mitinfo" src="https://github.com/user-attachments/assets/b0f0d3f1-eaff-439e-8af1-d504bf8bd68f" />
 
 ## Die Integration Tasmota
-Mit der Spätestens jetzt wird die Integration "Tasmota" interessant. Damit können Tasmota-Geräte vie MQTT gesteuert/überwacht werden. Die Integration ist recht einfach:
+Spätestens jetzt wird die Integration "Tasmota" interessant. Damit können Tasmota-Geräte vie MQTT gesteuert/überwacht werden (Home Assistant detektiert seit einiger Zeit, dass Tasmota basierte Geräte im Einsatz sind). Die Integration ist recht einfach:
 
 <img width="506" height="374" alt="tas1" src="https://github.com/user-attachments/assets/8d783098-d056-47fc-8226-b706688a0c09" />
 
@@ -164,7 +164,7 @@ Der nachfolgende Abschnitt beschreibt, wie MQTT Topics automatisch konfiguriert 
 * Auch wen Topics automatisch konfiguriert werden können bzw. eine Autodiscovery möglich ist, werden aber immer noch manuelle Konfigurationsschritte wie im nachfolgenden Kapitel "Anpassungen/Konfiguration der Home Assistant Umgebung" aufgeführt sind benötigt. Aus meiner Sicht stellt sich dann die Frage, ob man nicht alles an zentraler Stelle manuell konfiguriert oder nicht? Die Meinungen dazu sind vielfältig…
 
 Fazit:
-Autodiscovery von MQTT Topics ist möglich und funktioniert auch einwandfrei, insofern die geforderten Randbedingungen erfüllt sind. Gemäss meinem heutigen Wissensstand sind diese Bedingungen erfüllt.
+Autodiscovery von MQTT Topics ist möglich und funktioniert auch einwandfrei, insofern die geforderten Randbedingungen erfüllt sind. Gemäss meinem heutigen Wissensstand (Juli 2026) sind diese Bedingungen erfüllt.
 
 Hier eine (eben nicht kurze) Beschreibung zum Thema Autodiscovery, die ich von Google Gemini "erhalten" habe
 
