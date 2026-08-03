@@ -198,9 +198,15 @@ Diese Abbildung ist etwas älter (die Tasmota Integration war zu diesem Zeitpunk
 Diese Abbildung ist aktueller (Stand Juli 2026). Es fällt auf, dass ein weiterer Topic vorhanden ist. Er lautet: "tasmota/discovery/94A99043DC2C". Dieser Topic wurde durch die Tasmota Integration automatisch generiert und zeigt neben der Konfiguration ("**tasmota/discovery/94A99043DC2C/config**") auch auf, wann der gPlugM Adapter zuletzt gestartet wurde ("**tasmota/discovery/94A99043DC2C/sensors**").
 # Anpassungen/Konfiguration der Home Assistant Umgebung
 Nachdem das MQTT Topic erfolgreich Abonniert wurde, sind entsprechenden Entitäten in Home Assistant sichtbar. Diesen Entitäten kann ein passender Name zugewiesen werden. In unserem Fall wir der _Entität sensor.gplugm_z_ei_ der Name "**Bezug Gesamtenergie (HT und NT)**" zugewiesen.
-<img width="500" height="70" alt="ed1" src="https://github.com/user-attachments/assets/35d514e2-f293-4ba2-844e-e73f839795df" />
+
+<img width="500" height="700" alt="ed1" src="https://github.com/user-attachments/assets/35d514e2-f293-4ba2-844e-e73f839795df" />
+
 Abbildung: Bezug Gesamtenergie (HT und NT)
+
 <img width="500" height="700" alt="ed2" src="https://github.com/user-attachments/assets/359ebe49-a845-43b9-bed1-7695a394bd08" />
+
 Abbildung: Bezug Hochtarif (HT)
+
 <img width="500" height="700" alt="ed3" src="https://github.com/user-attachments/assets/9561b621-bca9-4e2c-aeef-571a7e4d1f9e" />
+
 Abbildung: Bezug Niedertarif (NT)
