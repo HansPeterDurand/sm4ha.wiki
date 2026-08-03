@@ -210,3 +210,37 @@ Abbildung: Bezug Hochtarif (HT)
 <img width="500" height="700" alt="ed3" src="https://github.com/user-attachments/assets/9561b621-bca9-4e2c-aeef-571a7e4d1f9e" />
 
 Abbildung: Bezug Niedertarif (NT)
+
+Home Assistant benötigt für die Visualisierung/Auswertung der durch den gPlugM IoT Adapter gelieferten Messwerte Eigenschaften wie:
+
+unit_of_measurement
+device_class
+state_class
+
+
+Die dazu benötigte Konfiguration muss in der Datei configuration.yaml vorgenommen werden:
+
+Hier ein Ausschnitt (aus der Datei configuration.yaml) für die Messwerte in [kWh] bzw. Entitäten:
+* sensor.gplugm_z_ei
+* sensor.gplugm_z_ei1
+* sensor.gplugm_z_ei2
+
+```yaml
+homeassistant:
+  customize:
+    sensor.gplugm_z_ei:
+      state_topic: "tele/gPlugM_43DC2C/SENSOR"
+      unit_of_measurement: "kWh"
+      device_class: energy
+      state_class: total_increasing
+    sensor.gplugm_z_ei1:
+      state_topic: "tele/gPlugM_43DC2C/SENSOR"
+      unit_of_measurement: "kWh"
+      device_class: energy
+     state_class: total_increasing
+    sensor.gplugm_z_ei2:
+      state_topic: "tele/gPlugM_43DC2C/SENSOR"    
+      unit_of_measurement: "kWh"
+      device_class: energy
+      state_class: total_increasing
+```
