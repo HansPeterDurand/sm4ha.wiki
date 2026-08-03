@@ -322,3 +322,12 @@ utility_meter:
     cycle: yearly
 ```
 Tipp: Die Konfiguration bzw. Die YAML-Syntax unbedingt prüfen (mittels der Entwicklerwerkzeuge von Home Assistant)
+
+# Konfiguration / Anpassung des Energie Dashboards.
+Home Assistant beinhaltet bereits bei der Installation ein Dashboard zum Thema Energie. Damit kann der der Bezug aber auch die Lieferung von Energie erfasst werden. In diesem Fall ist nur die Lieferung von elektrischer Energie erfasst.
+
+Bezug am 12. März 2026
+<img width="1200" height="588" alt="edb1" src="https://github.com/user-attachments/assets/a3ea2803-85b4-42ef-81ab-bde59e2145d1" />
+
+Bezug über den Zeitraum vom 1. bis am 12. März (morgens)
+<img width="1200" height="588" alt="edb2" src="https://github.com/user-attachments/assets/787b1d45-85e4-43bb-8b5e-56de1c34899d" />
