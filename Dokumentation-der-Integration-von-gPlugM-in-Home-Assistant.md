@@ -263,3 +263,15 @@ homeassistant:
       device_class: power
       state_class: measurement
 ```
+Good to know:
+* [device_class](https://www.home-assistant.io/integrations/sensor/#device-class): energy 
+* [device_class](https://www.home-assistant.io/integrations/sensor/#device-class): power 
+* [state_class: total_increasing](https://developers.home-assistant.io/blog/2021/08/16/state_class_total/) -  Beschreibt, dass dieser Messwert sich permanent erhöht (wird als immer grösser)
+* [state_class: measurement](https://developers.home-assistant.io/blog/2021/08/16/state_class_total/) - Beschreibt dass es sich um einen wechselnden Messwert handelt (z.B.: Spannung, Stromstärke, Leistung)
+
+Tipp: Die Konfiguration bzw. Die YAML-Syntax unbedingt prüfen (Entwicklerwerkzeuge von Home Assistant)
+ 
+Interessant sind die Helpers in Home Assistant. Sie sind ein sehr nützliches Tool, um den Verbrauch von Zählern (z.B. für Strom, Wasser, Gas, Heizung) über bestimmte Zeiträume zu verfolgen und automatisch zurückzusetzen. Sie sind ideal, um aggregierte Verbrauchsdaten für das Home Assistant Energie-Dashboard oder für eigene Auswertungen zu generieren. Weitere Infos zum Thema Utility Meter sind hier zu finden: 
+https://www.home-assistant.io/integrations/utility_meter/
+ 
+Die nachfolgend aufgeführten Helpers nutzen folgende Entitäten:
