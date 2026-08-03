@@ -189,3 +189,5 @@ In der [Home Assistant Tasmota Integration Anleitung](https://www.home-assistant
 * Falls du eigene Geräte via MQTT einbinden willst:
 Wenn du wissen möchtest, wie das allgemeine Protokoll aufgebaut ist (z.B. für DIY-Projekte), hilft dir die [Home Assistant MQTT Discovery Dokumentation](https://www.home-assistant.io/integrations/mqtt/#mqtt-discovery).
 #### End - Google Gemini
+#Verbindungstest zwischen dem gPlugM IoT Adapter und Home Assistant
+Auf der Home Assistant Instanz waren zuerst keine Entitäten ersichtlich. Das Problem bzw. die Ursache konnte mit der App MQTT Explorer lokalisiert werden. Auf dem MQTT Explorer sind die durch den gPlugM IoT Adapter gelieferten Daten ersichtlich. Das zugehörige MQTT-Topic lautet "**tele/gPlugM_43DC2C/SENSOR**".
