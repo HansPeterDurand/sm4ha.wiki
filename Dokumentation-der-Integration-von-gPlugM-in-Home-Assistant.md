@@ -102,6 +102,7 @@ Dank dem Support von Gantrisch Energie AG konnte festgestellt werden, dass die D
 Das mit dem gPlugM Adapter mitgelieferte Script ist generisch geschrieben. Ich habe das Script so angepasst (kurz gesagt auskommentiert), dass nur noch die für mich relvanten Werte angezeigt und via MQTT weitergeleitet werden.
 
 <img width="377" height="501" alt="hpt" src="https://github.com/user-attachments/assets/1d398dbb-8e9f-42f5-840b-e2ba49cb2b03" />
+
 Die optimierte Version
 
 ## Die Integration Tasmota
