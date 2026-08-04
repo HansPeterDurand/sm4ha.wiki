@@ -7,6 +7,7 @@
 
 # Ausgangslage
 Seit dem Jahr 2021 ist in unserem Haus ein Smart Meter vom Typ E450 (Firma Landis & Gyr) installiert und im operationellen Betrieb. Aus diversen Gründen bin ich daran interessiert, wann und wieviel elektrische Energie (Hoch- und Niedertarif) ich beziehe. Der Energiedienstleister ist die [Energie Thun AG](https://energiethun.ch/). 
+
 Seit nahezu zwei Jahren betreibe ich zwei Instanzen (eine Test- und Produktions-Plattform) von Home Assistant. [Home Assistant](https://www.home-assistant.io/) ist eine kostenlose, quelloffene Software zum Thema Hausautomation. Mittels dieser Software will ich den elektrischen Energieverbrauch visualisieren/auswerten und mir ein Abbild des aktuellen Energieverbrauchs zu machen.
 Per Zufall bin ich auf [Produkte der Firma Gantrisch Energie AG](https://gplug.ch/) gestossen, welche unter anderem auch in Home Assistant integriert werden können. Es besteht bereits eine Beschreibung für das Produkt gPlugD ([Integration gPlug in Home Assistant](https://gplug.ch/blog/integration-gplug-in-home-assistent/)).  
 
