@@ -58,7 +58,7 @@ Folgende Arbeitsschritte wurde ausgeführt
 5. Test der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz auf Stufe Netzwerk als auch Stufe MQTT mittels dem MQTT Explorer.
 6. Anpassungen/Konfiguration der Home Assistant Umgebung
 7. Konfiguration / Anpassung des Energie Dashboards.
-# Kontaktaufnahme mit dem Energiedienstleister
+# 1. Kontaktaufnahme mit dem Energiedienstleister
 Der Energielieferant (Energie Thun AG) stellt 1/4 jährlich Rechnung für den Bezug von Strom, Wasser und Gas. Ab Q2/2026 stehen den Kunden Informationen über den Energieverbrauch zu Verfügung. Mein Anliegen für die Nutzung der Schnittstelle des Smart Meters formulierte ich mittels einer Supportanfrage via E-Mail an die Energie Thun AG.
 
 Der Smart Meter Landis & Gyr E450 ist in der Lage diverse Informationen zum Thema Energieverbrauch bzw. Energielieferung über die Endkundenschnittstelle zu Verfügung zu stellen. Bei der für den gPlugM IoT Adapter genutzten Kundenschnittstelle handelt es sich um die M-Bus Schnittstelle (Feldbus). Informationen dazu sind über folgende Links verfügbar:
@@ -82,12 +82,12 @@ Informationen zum Thema OBIS-Kennziffern/Codes
 
 Erklärvideo auf YouTube: [OBIS-Kennziffer einfach erklärt](https://youtu.be/3MBf2GEXTHQ?si=Ti963HoSTKP2gsR0)
 
-# Anschluss des gPlugM IoT-Adapters an das IP-Netzwerk (WLAN-Verbindung)
+# 2. Anschluss des gPlugM IoT-Adapters an das IP-Netzwerk (WLAN-Verbindung)
 Das dedizierte Telemetrie WLAN (mit der SSID: "Telemetrie") wurde auf dem gPlugM IoT Adapter konfiguriert.
 
 <img width="200" height="400" alt="wlan" src="https://github.com/user-attachments/assets/0bf8ac4b-6312-4dab-9f43-9a3e4e59cf34" />
 
-# Anschluss des gPlugM IoT-Adapters an den Smart Meter 
+# 3. Anschluss des gPlugM IoT-Adapters an den Smart Meter 
 Sobald die Schnittstelle durch den Stromlieferanten freigeschaltet wurde, kann der gPlugM IoT Adapter an das Smart Meter angeschlossen werden. Die ersten Resultate war nicht gerade viel versprechend. Das Web Interface des gPlugM IoT Adapters zeigten keine Informationen an:
 
 <img width="600" height="500" alt="noinfo" src="https://github.com/user-attachments/assets/81973ba8-dd6e-427d-8ea2-fb8d2fd460e2" />
@@ -105,7 +105,7 @@ Spätestens jetzt wird die Integration "Tasmota" interessant. Damit können Tasm
 
 <img width="474" height="209" alt="Tas2" src="https://github.com/user-attachments/assets/225faeb3-22ac-4e64-b3eb-1d603c07342f" />
 
-# Konfiguration der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz via MQTT
+# 4. Konfiguration der Verbindung zwischen dem gPlugM IoT Adapter und der Home Assistant Instanz via MQTT
 
 Für die Integration des gPlugM IoT Adapter wird ein MQTT-Broker benötigt. Der Mosquito MQTT-Broker ist bereits seit einiger Zeit auf beiden Home Assistant Instanzen (Test und Produktion) installiert und in Betrieb. Für die Integration des gPlugM IoT Adapters wird ein entsprechender User mit Passwort benötigt. Die benötigten Parameter können nun auf der Konsole des gPlugM IoT Adapters konfiguriert werden.
 
@@ -190,14 +190,14 @@ In der [Home Assistant Tasmota Integration Anleitung](https://www.home-assistant
 * Falls du eigene Geräte via MQTT einbinden willst:
 Wenn du wissen möchtest, wie das allgemeine Protokoll aufgebaut ist (z.B. für DIY-Projekte), hilft dir die [Home Assistant MQTT Discovery Dokumentation](https://www.home-assistant.io/integrations/mqtt/#mqtt-discovery).
 #### End - Google Gemini
-# Verbindungstest zwischen dem gPlugM IoT Adapter und Home Assistant
+# 5. Verbindungstest zwischen dem gPlugM IoT Adapter und Home Assistant
 Auf der Home Assistant Instanz waren zuerst keine Entitäten ersichtlich. Das Problem bzw. die Ursache konnte mit der App MQTT Explorer lokalisiert werden. Auf dem MQTT Explorer sind die durch den gPlugM IoT Adapter gelieferten Daten ersichtlich. Das zugehörige MQTT-Topic lautet "**tele/gPlugM_43DC2C/SENSOR**".
 <img width="1200" height="311" alt="exp1" src="https://github.com/user-attachments/assets/3f385988-b384-4c0f-93e8-a56f39942823" />
 Diese Abbildung ist etwas älter (die Tasmota Integration war zu diesem Zeitpunkt nicht installiert) und zeigt die Werte des Topics: "tele/gPlugM_43DC2C/SENSOR" auf.
 <img width="1200" height="350" alt="exp2" src="https://github.com/user-attachments/assets/1c66eca5-8bc5-46ff-9722-4061b1796343" />
 
 Diese Abbildung ist aktueller (Stand Juli 2026). Es fällt auf, dass ein weiterer Topic vorhanden ist. Er lautet: "tasmota/discovery/94A99043DC2C". Dieser Topic wurde durch die Tasmota Integration automatisch generiert und zeigt neben der Konfiguration ("**tasmota/discovery/94A99043DC2C/config**") auch auf, wann der gPlugM Adapter zuletzt gestartet wurde ("**tasmota/discovery/94A99043DC2C/sensors**").
-# Anpassungen/Konfiguration der Home Assistant Umgebung
+# 6. Anpassungen/Konfiguration der Home Assistant Umgebung
 Nachdem das MQTT Topic erfolgreich Abonniert wurde, sind entsprechenden Entitäten in Home Assistant sichtbar. Diesen Entitäten kann ein passender Name zugewiesen werden. In unserem Fall wir der _Entität sensor.gplugm_z_ei_ der Name "**Bezug Gesamtenergie (HT und NT)**" zugewiesen.
 
 <img width="500" height="700" alt="ed1" src="https://github.com/user-attachments/assets/35d514e2-f293-4ba2-844e-e73f839795df" />
@@ -324,7 +324,7 @@ utility_meter:
 ```
 Tipp: Die Konfiguration bzw. Die YAML-Syntax unbedingt prüfen (mittels der Entwicklerwerkzeuge von Home Assistant)
 
-# Konfiguration / Anpassung des Energie Dashboards.
+# 7. Konfiguration / Anpassung des Energie Dashboards.
 Home Assistant beinhaltet bereits bei der Installation ein Dashboard zum Thema Energie. Damit kann der der Bezug aber auch die Lieferung von Energie erfasst werden. In diesem Fall ist nur die Lieferung von elektrischer Energie erfasst.
 
 Bezug am 12. März 2026
