@@ -76,7 +76,6 @@ https://www.strom.ch/de/media/15467/download
 Messwerte wie Energiemengen (Zählerstände) oder Leistungswerte werden über so genannte OBIS-Kennziffern/Codes gekennzeichnet.
 
 Informationen zum Thema OBIS-Kennziffern/Codes
-[OBIS codes - OneMeter Documentation](https://onemeter.com/docs/device/obis/)
 
 [IEC 62056-6-1:2023 - IEC 62056-6-1:2023](https://cdn.standards.iteh.ai/samples/104764/8356233bf80942e9ba6d5ac9cbdf3af0/IEC-62056-6-1-2023.pdf)
 
