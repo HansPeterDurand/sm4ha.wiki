@@ -99,10 +99,10 @@ Dank dem Support von Gantrisch Energie AG konnte festgestellt werden, dass die D
 
 <img width="390" height="900" alt="mitinfo" src="https://github.com/user-attachments/assets/b0f0d3f1-eaff-439e-8af1-d504bf8bd68f" />
 
-Das mit dem gPlugM Adapter mitgelieferte Script ist generisch geschrieben. Ich habe das Script so angepasst (kurz gesagt auskommentiert), dass nur noch die für mich relvanten Werte angezeigt und via MWTT weitergeleitet werden.
+Das mit dem gPlugM Adapter mitgelieferte Script ist generisch geschrieben. Ich habe das Script so angepasst (kurz gesagt auskommentiert), dass nur noch die für mich relvanten Werte angezeigt und via MQTT weitergeleitet werden.
 
 <img width="377" height="501" alt="hpt" src="https://github.com/user-attachments/assets/1d398dbb-8e9f-42f5-840b-e2ba49cb2b03" />
-
+Die optimierte Version
 
 ## Die Integration Tasmota
 Spätestens jetzt wird die Integration "Tasmota" interessant. Damit können Tasmota-Geräte vie MQTT gesteuert/überwacht werden (Home Assistant detektiert seit einiger Zeit, dass Tasmota basierte Geräte im Einsatz sind). Die Integration ist recht einfach:
