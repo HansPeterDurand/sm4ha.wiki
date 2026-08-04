@@ -199,8 +199,11 @@ Wenn du wissen möchtest, wie das allgemeine Protokoll aufgebaut ist (z.B. für 
 #### End - Google Gemini
 # 5. Verbindungstest zwischen dem gPlugM IoT Adapter und Home Assistant
 Auf der Home Assistant Instanz waren zuerst keine Entitäten ersichtlich. Das Problem bzw. die Ursache konnte mit der App MQTT Explorer lokalisiert werden. Auf dem MQTT Explorer sind die durch den gPlugM IoT Adapter gelieferten Daten ersichtlich. Das zugehörige MQTT-Topic lautet "**tele/gPlugM_43DC2C/SENSOR**".
+
 <img width="1200" height="311" alt="exp1" src="https://github.com/user-attachments/assets/3f385988-b384-4c0f-93e8-a56f39942823" />
+
 Diese Abbildung ist etwas älter (die Tasmota Integration war zu diesem Zeitpunkt nicht installiert) und zeigt die Werte des Topics: "tele/gPlugM_43DC2C/SENSOR" auf.
+
 <img width="1200" height="350" alt="exp2" src="https://github.com/user-attachments/assets/1c66eca5-8bc5-46ff-9722-4061b1796343" />
 
 Diese Abbildung ist aktueller (Stand Juli 2026). Es fällt auf, dass ein weiterer Topic vorhanden ist. Er lautet: "tasmota/discovery/94A99043DC2C". Dieser Topic wurde durch die Tasmota Integration automatisch generiert und zeigt neben der Konfiguration ("**tasmota/discovery/94A99043DC2C/config**") auch auf, wann der gPlugM Adapter zuletzt gestartet wurde ("**tasmota/discovery/94A99043DC2C/sensors**").
