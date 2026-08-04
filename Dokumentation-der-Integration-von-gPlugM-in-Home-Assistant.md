@@ -97,7 +97,9 @@ dem Smart Meter und dem gPlugM IoT Adapter stattfindet. Die entsprechenden Infor
 
 Dank dem Support von Gantrisch Energie AG konnte festgestellt werden, dass die Daten verschlüsselt übertragen werden. In einem ersten Schritt konnte das Problem dadurch behoben werden, dass die Verschlüsselung durch den Energielieferanten ausgeschaltet wurde (Smart Meter und gPlugM IoT Adapter sind nur wenige m voneinander entfernt installiert. Der physische Zugriff auf beide Geräte ist abgesichert). Nachdem die Verschlüsselung ausgeschaltet wurde, sind nun auf der Konsole des gPlugM IoT Adapters die durch den Smart Meter gelieferten Daten ersichtlich.
 <img width="390" height="900" alt="mitinfo" src="https://github.com/user-attachments/assets/b0f0d3f1-eaff-439e-8af1-d504bf8bd68f" />
-Das mit dem gPlugM Adapter mitgeliferte Script ist generisch geschrieben. Ich habe das Script so angepasst (kurz gesagt auskommentiert), dass nur noch die für mich relvanten Werte angezeigt und via MWTT weitergeleitet werden.
+
+Das mit dem gPlugM Adapter mitgelieferte Script ist generisch geschrieben. Ich habe das Script so angepasst (kurz gesagt auskommentiert), dass nur noch die für mich relvanten Werte angezeigt und via MWTT weitergeleitet werden.
+
 <img width="377" height="501" alt="hpt" src="https://github.com/user-attachments/assets/1d398dbb-8e9f-42f5-840b-e2ba49cb2b03" />
 
 
