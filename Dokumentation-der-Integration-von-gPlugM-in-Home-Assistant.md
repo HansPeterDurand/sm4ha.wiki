@@ -26,15 +26,15 @@ Folgende Komponenten und Software Versionen werden eingesetzt
 * Landis & Gyr E450
 
 ### Home Assistant
-* 2026.07 Bestehend aus:
-  * Core 2026.7.4
-  * Supervisor 2026.07.3
-  * Operating System 18.1
-  * Frontend 20260624.6
+* 2026.10 Bestehend aus:
+  * Core 2026.10.1
+  * Supervisor 2026.09.3
+  * Operating System 18.3
+  * Frontend 20260930.3
 * Folgende Integration ist aus meiner Sicht notwendig ja unabdingbar
   * Tasmota - Mit dieser Integration kann die Tasmota basierte Autodiscovery von MQTT Topics genutzt werden.
 * Folgende Apps werden benötigt:
-  * Mosquito MQTT Broker 7.1.0
+  * Mosquito MQTT Broker 7.1.1
   * MQTT Explorer 1.0.3 (Hilfreich für Fehlersuche). Es gibt seit einiger Zeit auch ein MQTT-Client der unter Windows oder Linux betrieben werden kann ([Link](https://mqtt-explorer.com/)). Ebenfalls sehr empfehlenswert.
 
 ### gPlugM IoT-Adapter
@@ -167,11 +167,11 @@ Im obigen Beipiel wurden weiter Anpassungen/Konfigurationen vorgenommen. Diese s
 
 ### Automatische Konfiguration oder Autodiscovery
 Der nachfolgende Abschnitt beschreibt, wie MQTT Topics automatisch konfiguriert werden können. Dabei ist folgendes zu beachten:
-* Es hat in der Vergangenheit einige Veränderungen/Anpassungen bei gegeben. Und zwar auf Seite Home Assistant und auf Seite Tasmota. Dieser Text gibt den Aktuellen Stand des Wissens vom Juli 2026 wider.
+* Es hat in der Vergangenheit einige Veränderungen/Anpassungen bei gegeben. Und zwar auf Seite Home Assistant und auf Seite Tasmota. Dieser Text gibt den Aktuellen Stand des Wissens vom Oktober 2026 wider.
 * Auch wen Topics automatisch konfiguriert werden können bzw. eine Autodiscovery möglich ist, werden aber immer noch manuelle Konfigurationsschritte wie im nachfolgenden Kapitel "Anpassungen/Konfiguration der Home Assistant Umgebung" aufgeführt sind benötigt. Aus meiner Sicht stellt sich dann die Frage, ob man nicht alles an zentraler Stelle manuell konfiguriert oder nicht? Die Meinungen dazu sind vielfältig…
 
 Fazit:
-Autodiscovery von MQTT Topics ist möglich und funktioniert auch einwandfrei, insofern die geforderten Randbedingungen erfüllt sind. Gemäss meinem heutigen Wissensstand (Juli 2026) sind diese Bedingungen erfüllt.
+Autodiscovery von MQTT Topics ist möglich und funktioniert auch einwandfrei, insofern die geforderten Randbedingungen erfüllt sind. Gemäss meinem heutigen Wissensstand (Oktober 2026) sind diese Bedingungen erfüllt.
 
 Hier eine (eben nicht kurze) Beschreibung zum Thema Autodiscovery, die ich von Google Gemini "erhalten" habe
 
