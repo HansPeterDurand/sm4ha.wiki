@@ -4,6 +4,7 @@
 | :------: |:-----------------| :----------| -----------------:|
 | 2.0      | Wiki Version     | 29.07.2026 | Hans Peter Durand |
 | 2.1      | Übernahme fertig | 04.08.2026 | Hans Peter Durand |
+| 2.2      | Versionen        | 12.10.2026 | Hans Peter Durand |
 
 # Ausgangslage
 Seit dem Jahr 2021 ist in unserem Haus ein Smart Meter vom Typ E450 (Firma Landis & Gyr) installiert und im operationellen Betrieb. Aus diversen Gründen bin ich daran interessiert, wann und wieviel elektrische Energie (Hoch- und Niedertarif) ich beziehe. Der Energiedienstleister ist die [Energie Thun AG](https://energiethun.ch/). 
