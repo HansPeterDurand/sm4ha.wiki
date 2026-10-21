@@ -335,7 +335,9 @@ utility_meter:
 ```
 Tipp: Die Konfiguration bzw. Die YAML-Syntax unbedingt prüfen (mittels der Entwicklerwerkzeuge von Home Assistant)
 
-Als alternative bietet sich die Konfiguration der Utiliy Meter via GUI an. Die ist möglich ab der Version 2022.4 von Home Assistant. Und zwar über: Einstellungen ➔ Geräte & Dienste ➔ Helfer.
+Als Alternative bietet sich die Konfiguration der Utiliy Meter via GUI an. Die ist möglich ab der Version 2022.4 von Home Assistant. Und zwar über: Einstellungen ➔ Geräte & Dienste ➔ Helfer.
+
+
 
 
 # 7. Konfiguration / Anpassung des Energie Dashboards.
