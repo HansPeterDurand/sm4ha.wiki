@@ -164,7 +164,7 @@ homeassistant:
       state_class: total_increasing
 
 ```
-Im obigen Beipiel wurden weiter Anpassungen/Konfigurationen vorgenommen. Diese sind notwendig und werden im nachfolgenden Kapitel "Anpassungen/Konfiguration der Home Assistant Umgebung" besprochen.
+Im obigen Beispiel wurden weiter Anpassungen/Konfigurationen vorgenommen. Diese sind notwendig und werden im nachfolgenden Kapitel "Anpassungen/Konfiguration der Home Assistant Umgebung" besprochen.
 
 ### Automatische Konfiguration oder Autodiscovery
 Der nachfolgende Abschnitt beschreibt, wie MQTT Topics automatisch konfiguriert werden können. Dabei ist folgendes zu beachten:
@@ -334,6 +334,9 @@ utility_meter:
     cycle: yearly
 ```
 Tipp: Die Konfiguration bzw. Die YAML-Syntax unbedingt prüfen (mittels der Entwicklerwerkzeuge von Home Assistant)
+
+Als alternative bietet sich die Konfiguration der Utiliy Meter via GUI an. Die ist möglich ab der Version 2022.4 von Home Assistant. Und zwar über: Einstellungen ➔ Geräte & Dienste ➔ Helfer.
+
 
 # 7. Konfiguration / Anpassung des Energie Dashboards.
 Home Assistant beinhaltet bereits bei der Installation ein Dashboard zum Thema Energie. Damit kann der der Bezug aber auch die Lieferung von Energie erfasst werden. In diesem Fall ist nur die Lieferung von elektrischer Energie erfasst.
