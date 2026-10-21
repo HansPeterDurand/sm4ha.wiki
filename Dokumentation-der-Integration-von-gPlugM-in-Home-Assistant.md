@@ -5,6 +5,7 @@
 | 2.0      | Wiki Version     | 29.07.2026 | Hans Peter Durand |
 | 2.1      | Übernahme fertig | 04.08.2026 | Hans Peter Durand |
 | 2.2      | Versionen        | 12.10.2026 | Hans Peter Durand |
+| 2.3      | Utility Meter    | 21.10.2026 | Hans Peter Durand |
 
 # Ausgangslage
 Seit dem Jahr 2021 ist in unserem Haus ein Smart Meter vom Typ E450 (Firma Landis & Gyr) installiert und im operationellen Betrieb. Aus diversen Gründen bin ich daran interessiert, wann und wieviel elektrische Energie (Hoch- und Niedertarif) ich beziehe. Der Energiedienstleister ist die [Energie Thun AG](https://energiethun.ch/). 
@@ -335,11 +336,13 @@ utility_meter:
 ```
 Tipp: Die Konfiguration bzw. Die YAML-Syntax unbedingt prüfen (mittels der Entwicklerwerkzeuge von Home Assistant)
 
-Als Alternative bietet sich die Konfiguration der Utiliy Meter via GUI an. Die ist möglich ab der Version 2022.4 von Home Assistant. Und zwar über: Einstellungen ➔ Geräte & Dienste ➔ Helfer.
+Als Alternative bietet sich die Konfiguration der Utiliy Meter via GUI an. Die ist möglich ab der Version 2022.4 von Home Assistant. Und zwar über: _Einstellungen ➔ Geräte & Dienste ➔ Helfer_.
 
 <img width="500" height="900" alt="Helper Wasser" src="https://github.com/user-attachments/assets/ee9654f1-6fd1-4910-9dac-ac37289674ea" />
 
 Abbildung: Konfiguration des Helpers vom Typ "Utility Meter"
+
+Anmerkung: Persönlich habe ich den Eindruck, dass die Konfiguration via GUI besser und übersichtlicher ist.
 
 # 7. Konfiguration / Anpassung des Energie Dashboards.
 Home Assistant beinhaltet bereits bei der Installation ein Dashboard zum Thema Energie. Damit kann der der Bezug aber auch die Lieferung von Energie erfasst werden. In diesem Fall ist nur die Lieferung von elektrischer Energie erfasst.
