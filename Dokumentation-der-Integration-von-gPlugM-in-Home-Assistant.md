@@ -337,8 +337,9 @@ Tipp: Die Konfiguration bzw. Die YAML-Syntax unbedingt prüfen (mittels der Entw
 
 Als Alternative bietet sich die Konfiguration der Utiliy Meter via GUI an. Die ist möglich ab der Version 2022.4 von Home Assistant. Und zwar über: Einstellungen ➔ Geräte & Dienste ➔ Helfer.
 
+<img width="500" height="900" alt="Helper Wasser" src="https://github.com/user-attachments/assets/ee9654f1-6fd1-4910-9dac-ac37289674ea" />
 
-
+Abbildung: Konfiguration des Helpers vom Typ "Utility Meter"
 
 # 7. Konfiguration / Anpassung des Energie Dashboards.
 Home Assistant beinhaltet bereits bei der Installation ein Dashboard zum Thema Energie. Damit kann der der Bezug aber auch die Lieferung von Energie erfasst werden. In diesem Fall ist nur die Lieferung von elektrischer Energie erfasst.
