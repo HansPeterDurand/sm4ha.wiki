@@ -344,7 +344,38 @@ Abbildung: Konfiguration des Helpers vom Typ "Utility Meter"
 
 Anmerkung: Persönlich habe ich den Eindruck, dass die Konfiguration via GUI besser und übersichtlicher ist.
 
-# 7. Konfiguration / Anpassung des Energie Dashboards.
+# 7. Exception Handling
+Es kann der Fall eintreten, dass keine Daten vom Sensor geliefert werden. In meiner Falle trat dies ein, nach eine Crash des gPlugM Adapters oder nach einem Update des MQTT Brokers. Dies führte zu "peaks" im Energy Dashboard. Um dies zu verhindern müssen die gelieferten Daten überprüft un wo notwendig angepasst werden. Hier eine Beipiel für den Gesamtverbrauch der el. Energie bezeichnet mit "Strom Wirkleistung Bereinigt"
+
+```yaml
+template:
+  - sensor:
+      - name: "Strom Wirkleistung Bereinigt"
+        unique_id: strom_wirkleistung_bereinigt
+        unit_of_measurement: "kW"
+        device_class: power
+        state_class: measurement
+        state: >
+          {% set raw = states('sensor.gplugm_z_pi') %}
+          {% set last = this.state | float(0) %}
+          
+          {# Prüfen, ob der Rohwert eine gültige Zahl ist #}
+          {% if raw in ['unavailable', 'unknown', 'none'] or raw is none %}
+            {{ last }}
+          {% else %}
+            {% set val = raw | float(0) %}
+            {# Wenn der neue Wert kleiner ist als der alte (Absturz/Reset) oder 0, behalte den letzten Wert #}
+            {% if val < last or val == 0 %}
+              {{ last }}
+            {% else %}
+              {{ val }}
+            {% endif %}
+          {% endif %}
+```
+
+
+
+# 8. Konfiguration / Anpassung des Energie Dashboards.
 Home Assistant beinhaltet bereits bei der Installation ein Dashboard zum Thema Energie. Damit kann der der Bezug aber auch die Lieferung von Energie erfasst werden. In diesem Fall ist nur die Lieferung von elektrischer Energie erfasst.
 
 Bezug am 12. März 2026
