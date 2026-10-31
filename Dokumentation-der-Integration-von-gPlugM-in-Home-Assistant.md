@@ -6,7 +6,7 @@
 | 2.1      | Übernahme fertig   | 04.08.2026 | Hans Peter Durand |
 | 2.2      | Versionen          | 12.10.2026 | Hans Peter Durand |
 | 2.3      | Utility Meter      | 20.10.2026 | Hans Peter Durand |
-| 2.4      | Exception Handling | 21.10.2026 | Hans Peter Durand |
+| 2.4      | Exception Handling | 31.10.2026 | Hans Peter Durand |
 
 # Ausgangslage
 Seit dem Jahr 2021 ist in unserem Haus ein Smart Meter vom Typ E450 (Firma Landis & Gyr) installiert und im operationellen Betrieb. Aus diversen Gründen bin ich daran interessiert, wann und wieviel elektrische Energie (Hoch- und Niedertarif) ich beziehe. Der Energiedienstleister ist die [Energie Thun AG](https://energiethun.ch/). 
@@ -30,14 +30,14 @@ Folgende Komponenten und Software Versionen werden eingesetzt
 
 ### Home Assistant
 * 2026.10 Bestehend aus:
-  * Core 2026.10.1
-  * Supervisor 2026.09.3
-  * Operating System 18.3
-  * Frontend 20260930.3
+  * Core 2026.10.4
+  * Supervisor 2026.10.5
+  * Operating System 18.4
+  * Frontend 20260930.5
 * Folgende Integration ist aus meiner Sicht notwendig ja unabdingbar
   * Tasmota - Mit dieser Integration kann die Tasmota basierte Autodiscovery von MQTT Topics genutzt werden.
 * Folgende Apps werden benötigt:
-  * Mosquito MQTT Broker 7.1.1
+  * Mosquito MQTT Broker 7.1.3
   * MQTT Explorer 1.0.3 (Hilfreich für Fehlersuche). Es gibt seit einiger Zeit auch ein MQTT-Client der unter Windows oder Linux betrieben werden kann ([Link](https://mqtt-explorer.com/)). Ebenfalls sehr empfehlenswert.
 
 ### gPlugM IoT-Adapter
