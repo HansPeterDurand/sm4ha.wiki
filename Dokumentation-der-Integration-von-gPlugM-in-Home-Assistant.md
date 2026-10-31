@@ -346,7 +346,7 @@ Abbildung: Konfiguration des Helpers vom Typ "Utility Meter"
 Anmerkung: Persönlich habe ich den Eindruck, dass die Konfiguration via GUI besser und übersichtlicher ist.
 
 # 7. Exception Handling
-Es kann der Fall eintreten, dass keine Daten vom Sensor geliefert werden. In meiner Falle trat dies ein, nach eine Crash des gPlugM Adapters oder nach einem Update des MQTT Brokers. Dies führte zu "peaks" im Energy Dashboard. Um dies zu verhindern müssen die gelieferten Daten überprüft un wo notwendig angepasst werden. Hier eine Beipiel für den Gesamtverbrauch der el. Energie bezeichnet mit "Strom Wirkleistung Bereinigt"
+Es kann der Fall eintreten, dass keine Daten vom Sensor geliefert werden. In meinem Fall trat dies nach einem Sensor-Reset des gPlugM Adapters oder nach einem Update des MQTT Brokers ein. (In diversen Foren  wird erwähnt, dass derselbe Effekt nach einem Decodier-Fehler oder einem WLAN Unterbruch auftreten könne.) Diese Störung führt zu "peaks" im Energy Dashboard und natürlich auch in der Datenbank. Um dies zu verhindern müssen die gelieferten Daten überprüft un wo notwendig angepasst werden. Hier eine Beispiel für den Gesamtverbrauch der el. Energie bezeichnet mit "Strom Wirkleistung Bereinigt"
 
 ```yaml
 template:
